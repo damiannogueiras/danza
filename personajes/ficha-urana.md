@@ -10,16 +10,16 @@ relacionado: ["[[guion-dinero-i]]", "[[personajes/ficha-cutre]]", "[[ficha-plant
 ---
 
 ## 1. Identidad básica
-- **Nombre / apodo:**
-- **Edad:**
-- **Profesión / oficio:**
-- **Cómo se presenta cuando le preguntan "a qué te dedicas":**
+- **Nombre / apodo:** **Úrsula**. Nombre propio — no es un apodo de función como el Chapuzas: tiene nombre de persona, de bautizada. Le llamaban **"la bruja desterrada"** — nadie la nombra por su nombre; el nombre propio existe pero casi nadie lo usa. La bruja: la que vive aparte, la que da miedo o asco. Desterrada: no eligió la mugre — la echaron, o al menos eso cree.
+- **Edad:** 50 años. Es una Sandra de todos los tiempos: no pertenece a un momento concreto, se manifiesta en pasado y en futuro. Antigua en edad y en vida — lleva ahí desde siempre, como si hubiera estado siempre en la mugre aunque Sandra la descubra a distintas edades.
+- **Profesión / oficio:** no mendiga, no pide. **Recolectora.** Recoge lo que otros tiran o lo que la naturaleza suelta, y lo transforma para su uso y beneficio personal. Nadie le ha dado nada: todo lo que tiene pasó por sus manos y su astucia. (La mendiga del guion en realidad no pide — convierte el mundo en su fuente de aprovisionamiento. El pedir, con la mano extendida, quizá es el gesto que le queda prohibido: pedir sería reconocer necesidad, y reconocer necesidad es caer en la vergüenza.)
+- **Cómo se presenta cuando le preguntan "a qué te dedicas":** no miente y no se justifica: **"Me dedico a sobrevivir, sin más, hasta que un día no amanezca."** La pregunta no la avergüenza — la atraviesa con una calma que incomoda al que pregunta. Su oficio es sobrevivir; su único plan es el final. No habla de futuro para mejorar nada: su futuro es la interrupción. Esa franqueza es su escudo — nadie sabe qué contestarle.
 
 ## 2. Descripción física
-- **Postura general:**
-- **Rostro:**
-- **Manos:**
-- **Voz:**
+- **Postura general:** camina cerca del suelo: encorvada, acuclillada, a veces de rodillas. El cuerpo nunca se abre — no hay gesto que despliegue el pecho o alce el mentón. El peso va hacia el suelo: no se apoya en el suelo, tiende hacia él. De pie apenas está de pie: es una pausa entre un crouché y el siguiente. La vertical le está prohibida (o reservada para algo que aún no sabemos).
+- **Rostro:** cuando mira, ve dos cosas y están en la misma capa: **el suelo y la oportunidad**. Olisquea y observa — la nariz participa de la mirada, el rostro es un órgano de rastreo. No levanta los ojos del plano medio; si lo hace, es a costa de forzar el cuello torcido y dolorido: mirar arriba le duele (y arriba está la gente, el dinero, el estándar).
+- **Manos:** sucias, con grietas, artríticas y arrugadas. Manos de trabajo sin trabajo reconocido. El ritmo de recogida tiene dos tiempos incompatibles: **recogen rápido, cierran lento** — los dedos van hacia el objeto con urgencia, pero las articulaciones inflamadas impiden que el puño se cierre a la velocidad del deseo. Y cuando la mano va hacia algo, la mirada va clavada en él: **mira fijo al objeto de deseo**. En esa frase está todo: Úrsula quiere — y la parte que la alumbró es "la que se sintió sucia por querer". El deseo existe, le quedó esta vía.
+- **Voz:** ronca. Al expresarse emite sonidos guturales, y lo hace muy pocas veces — solo si se siente amenazada. El silencio no es timidez: es ahorro. La palabra también se recoge y se guarda; solo sale el sonido cuando algo amenaza lo que es suyo.
 - **Vestuario:**
 - **Objeto fetiche:**
 
