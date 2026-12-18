@@ -5,3 +5,14 @@
 .trash/
 .DS_Store
 .obsidian/cache/
+
+# Kimaki: base de datos de sesiones y logs locales
+/discord-sessions.db
+/discord-sessions.db-shm
+/discord-sessions.db-wal
+/kimaki.log
+
+# Secretos locales, si los usas
+.env
+.env.*
+!.env.example
