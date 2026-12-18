@@ -56,7 +56,7 @@ O dentro de una sesión: menciona `@director-bufon` o pide "cambia al agent dire
 
 | Archivo | Carpeta | Propósito | Actualización |
 |---------|---------|-----------|---------------|
-| `Sesion_Bufon.md` | `sesiones/` | Plantilla base sesión experimentación (75 min) | Rara vez |
+| `_plantilla-sesion.md` | `sesiones/` | Plantilla base sesión experimentación | Rara vez |
 | `Sesion_XX.md` | `sesiones/` | Registro de cada sesión realizada | Cada sesión |
 | `Referencias.md` | `sesiones/` | Técnicas, influencias y referencias (Body Weather, Andrés Corchero, Leo Bassi, Marcel Marceau, James Thierrée...) | Continuo |
 | `ideas.md` | `ideas/` | Ideas generales y propuestas | Continuo |
@@ -78,7 +78,7 @@ O dentro de una sesión: menciona `@director-bufon` o pide "cambia al agent dire
 
 ## Próxima Acción
 
-> **Sesión 1**: Experimentación pura. Usar `sesiones/Sesion_Bufon.md` como guía.
+> **Sesión 1**: Experimentación pura. Usar `sesiones/_plantilla-sesion.md` como guía.
 > - Sandra: traer 2-3 frases movimiento base
 > - Damián: setup grabación (celular + trípode + luz)
 > - Objetos: 3-4 cada uno (bastón, libro, espejo, flor, silla, foco...)

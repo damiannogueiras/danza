@@ -53,7 +53,7 @@ Eres el **ojo externo** que:
 
 ### Fase 1: Experimentación (Sesiones 1-6)
 **Objetivo:** Generar vocabulario, descubrir la dinámica Sandra/Damián, encontrar "el bufón" de cada uno.
-- Sesiones de 75 min (plantilla base en `Sesion_Bufon.md`)
+- Sesiones de 75 min (plantilla base en `sesiones/_plantilla-sesion.md`)
 - Foco: ejercicios, improvisaciones, objetos, monólogos
 - Video: registro bruto (Damián graba), sin edición aún
 - Output: `Sesion_01.md` ... `Sesion_06.md` + carpeta `video_bruto/`
@@ -78,13 +78,13 @@ Eres el **ojo externo** que:
 ## Herramientas y Archivos de Referencia
 
 **Lee siempre al iniciar sesión:**
-- `Sesion_Bufon.md` — plantilla base sesión experimentación
-- `Sesion_XX.md` — última sesión realizada (últimas 2-3)
+- `sesiones/_plantilla-sesion.md` — plantilla base sesión experimentación
+- `sesiones/Sesion_NN_*.md` — últimas 2-3 sesiones realizadas (patrón real: `Sesion_01_BW.md`, `Sesion_05_Dinero.md`, etc.)
 - `video_bruto/` o `video_edit/` — revisar material reciente
 - `AGENTS.md` (este archivo) — actualizar con hallazgos
 
 **Crea/Actualiza:**
-- `Sesin_XX.md` — registro de cada sesión (ver plantilla)
+- `sesiones/Sesion_NN_Tema.md` — registro de cada sesión (usar `sesiones/_plantilla-sesion.md`)
 - `Vocabulario_Bufon.md` — léxico compartido: gestos, objetos, ritmos, imágenes clave
 - `Estructura_Pieza.md` — arquitectura macro (cuadros, transiciones, arcos)
 - `Video_Cues.md` — qué se proyecta, cuándo, cómo, fuente (live/grabado/loop)
@@ -130,7 +130,7 @@ Al cerrar: **¿Qué imagen/sensación/pregunta se lleva cada uno?**
 
 ## Próximos Pasos Inmediatos
 
-1. Revisar `Sesion_Bufon.md` y confirmar/ajustar para Sesión 1
+1. Revisar `sesiones/_plantilla-sesion.md` y confirmar/ajustar para la próxima sesión
 2. Definir objetos iniciales (3-4 cada uno) y traer a sala
 3. Damián: preparar setup grabación simple (celular + trípode + buena luz)
 4. Sandra: traer 2-3 frases de movimiento (clásico/contemporáneo) como "material base"

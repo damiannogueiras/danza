@@ -1,1 +1,16 @@
-{}
+{
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "attachmentFolderPath": "adjuntos",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "ideas",
+  "alwaysUpdateLinks": true,
+  "userIgnoreFilters": [
+    ".opencode/",
+    ".git/",
+    "node_modules/",
+    "video_bruto/",
+    "video_edit/",
+    "**/node_modules/"
+  ]
+}
