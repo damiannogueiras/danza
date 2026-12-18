@@ -20,11 +20,14 @@ relacionado: ["[[guion-dinero-i]]", "[[personajes/ficha-cutre]]", "[[ficha-plant
 - **Rostro:** cuando mira, ve dos cosas y están en la misma capa: **el suelo y la oportunidad**. Olisquea y observa — la nariz participa de la mirada, el rostro es un órgano de rastreo. No levanta los ojos del plano medio; si lo hace, es a costa de forzar el cuello torcido y dolorido: mirar arriba le duele (y arriba está la gente, el dinero, el estándar).
 - **Manos:** sucias, con grietas, artríticas y arrugadas. Manos de trabajo sin trabajo reconocido. El ritmo de recogida tiene dos tiempos incompatibles: **recogen rápido, cierran lento** — los dedos van hacia el objeto con urgencia, pero las articulaciones inflamadas impiden que el puño se cierre a la velocidad del deseo. Y cuando la mano va hacia algo, la mirada va clavada en él: **mira fijo al objeto de deseo**. En esa frase está todo: Úrsula quiere — y la parte que la alumbró es "la que se sintió sucia por querer". El deseo existe, le quedó esta vía.
 - **Voz:** ronca. Al expresarse emite sonidos guturales, y lo hace muy pocas veces — solo si se siente amenazada. El silencio no es timidez: es ahorro. La palabra también se recoge y se guarda; solo sale el sonido cuando algo amenaza lo que es suyo.
-- **Vestuario:**
-- **Objeto fetiche:**
+- **Vestuario:** ropa oscura, hecha de trozos de otras ropas que encontró tiradas — un vestido de remiendos donde cada trozo fue una prenda de alguien más. Encima, un **chal** que le sirve para camuflarse y no ser vista: se envuelve y desaparece; la ropa no la viste, la esconde. Vestirse es enmugrarse.
+- **Objeto fetiche:** **los palos de madera torcida, labrada por el tiempo.** Tres usos, un objeto: apoyo (bastón), arma (defensa) y joya (colgantes y pendientes). Es su tesis en miniatura: lo que el mundo tira torcido, ella lo labra — el tiempo la labra a ella también — y lo convierte en algo que la sostiene, la protege y la adorna. La transformación no es reparación (eso es del Chapuzas): es alquimia.
 
 ## 3. Estado corporal (en escena)
-- (Pendiente.)
+- **Motor del estado:** encontrar. Comida, o algo que le guste o le sea útil. La activación no viene de la gente ni del dinero: viene del hallazgo. El cuerpo se enciende olfateando y escaneando; el hallazgo dispara la ráfaga.
+- **Dos velocidades:** ráfagas y lentitud. Casi todo el día va lento — rastreo a ras de suelo, economía total. Cuando encuentra (o huele) algo bueno, ráfaga: la mano va rápido, el cuerpo se lanza en un estallido corto, y luego vuelve a la lentitud. No hay ritmo medio.
+- **El susto:** se asusta fácilmente con presencias que no espera. Ante el susto, el cuerpo puede **inmovilizarse** — no elige: se le congela. Es la exiliada pura: el sistema que la esconde también la bloquea.
+- **Ante la amenaza**, todas las respuestas son posibles: **inmovilizarse, camuflarse (el chal), atacar (el palo), huir.** No hay una defensa predeterminada — decide (o decide el cuerpo) según el instante. Para escena: cuatro salidas de un mismo susto, todas verdaderas; el estado se puede variar repitiendo la misma amenaza con distinta salida.
 
 ## 4. Vida social
 - (Pendiente.)
