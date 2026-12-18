@@ -1,3 +1,7 @@
+---
+tags: [idea, movil, ejercicio]
+relacionado: ["[[ideas]]", "[[ideas/uso-del-movil]]"]
+---
 # Sesión: Improvisaciones móvil → pieza de 5 minutos
 
 **Duración de la sesión:** 50 minutos.

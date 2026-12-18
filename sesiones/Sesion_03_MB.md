@@ -1,3 +1,7 @@
+---
+tags: [sesion, mb, body-weather]
+relacionado: ["[[Referencias]]", "[[Vocabulario_Bufon]]"]
+---
 # Sesión 03 — Movement (MB)
 
 **Fecha:** 2026-10-26

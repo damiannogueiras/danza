@@ -1,3 +1,7 @@
+---
+tags: [guion, dinero, partes, cuadro]
+relacionado: ["[[ideas]]", "[[personajes/ficha-cutre]]", "[[personajes/ficha-urana]]", "[[carmen_partes]]", "[[Estructura_Pieza]]", "[[Video_Cues]]"]
+---
 # Guion Dinero I — Trabajo con Partes
 
 **Base teórica:** Dos visiones complementarias sobre las partes de la personalidad:

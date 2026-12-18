@@ -1,3 +1,7 @@
+---
+tags: [sesion, dinero, partes]
+relacionado: ["[[guion-dinero-i]]", "[[personajes/ficha-cutre]]", "[[personajes/ficha-urana]]"]
+---
 # Sesión 05 — Dinero (improvisación / partes)
 
 **Fecha:** 2026-11-20

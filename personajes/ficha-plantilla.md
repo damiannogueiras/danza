@@ -1,3 +1,7 @@
+---
+tags: [plantilla, personaje]
+relacionado: ["[[personajes/ficha-cutre]]", "[[personajes/ficha-urana]]"]
+---
 # Ficha de personaje — Plantilla
 
 > Estructura base. Rellenar con los datos de cada personaje.

@@ -1,3 +1,7 @@
+---
+tags: [pieza, estructura, arco]
+relacionado: ["[[Vocabulario_Bufon]]", "[[Video_Cues]]", "[[guion-dinero-i]]"]
+---
 # Estructura de la Pieza — arquitectura macro
 
 > Documento vivo. Aquí se fija (y se mueve) el arco de la pieza: cuadros, transiciones, duración, necesidades técnicas.

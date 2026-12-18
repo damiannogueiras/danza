@@ -1,3 +1,7 @@
+---
+tags: [sesion, bufon, personaje]
+relacionado: ["[[Vocabulario_Bufon]]", "[[ideas]]"]
+---
 # Sesión de Ensayo: Personaje Bufón — Sandra & Damián
 
 ## Participantes

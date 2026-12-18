@@ -1,3 +1,7 @@
+---
+tags: [referencia, psicologia, partes, mario-salvador]
+relacionado: ["[[guion-dinero-i]]", "[[carmen_partes]]"]
+---
 Aquí tienes un resumen estructurado de la entrevista, diseñado específicamente para clasificar las distintas **"partes"** (dimensiones y mecanismos internos) de la psique humana que describe Mario Salvador y entender cómo interactúan entre sí en la dinámica del trauma, la disociación y la sanación.
 
 ---

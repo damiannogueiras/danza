@@ -1,3 +1,7 @@
+---
+tags: [sesion, body-weather, experimentacion]
+relacionado: ["[[Vocabulario_Bufon]]", "[[Referencias]]"]
+---
 # Sesión 01 — Experimentación
 
 **Fecha:** 2026-10-07

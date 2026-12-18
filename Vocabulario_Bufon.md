@@ -1,3 +1,7 @@
+---
+tags: [vocabulario, bufon, lenguaje]
+relacionado: ["[[Estructura_Pieza]]", "[[sesiones/Sesion_01_BW]]", "[[sesiones/Sesion_02_Bufon]]"]
+---
 # Vocabulario Bufón — léxico compartido
 
 > Documento vivo. Gestos, objetos, ritmos, imágenes y palabras que se repiten y empiezan a formar lenguaje de pieza.

@@ -1,3 +1,7 @@
+---
+tags: [sesion, dinero, cuerpo, urana, cutre]
+relacionado: ["[[guion-dinero-i]]", "[[personajes/ficha-cutre]]", "[[personajes/ficha-urana]]", "[[Referencias]]"]
+---
 # Sesión 06 — Dinero: del nombre al cuerpo
 
 **Fecha:** 2026-11-30

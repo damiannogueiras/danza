@@ -1,3 +1,7 @@
+---
+tags: [referencias, tecnicas, influencias]
+relacionado: ["[[Estructura_Pieza]]", "[[Vocabulario_Bufon]]"]
+---
 # Referencias — Pieza Bufón: Sandra & Damián
 
 Recolección de técnicas, influencias, materiales y referencias que nutren el proyecto.

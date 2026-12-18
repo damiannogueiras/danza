@@ -1,3 +1,7 @@
+---
+tags: [referencia, psicologia, partes, carmen-cuenca]
+relacionado: ["[[guion-dinero-i]]", "[[personajes/ficha-cutre]]"]
+---
 # Estructura Temática: Las partes de la personalidad
 **Invitada:** Carmen Cuenca | **Podcast:** *Radicalmente* (Fundación Radika)
 

@@ -1,3 +1,7 @@
+---
+tags: [idea, movil, bufon]
+relacionado: ["[[ideas]]", "[[sesiones/Sesion_04_LluviaIdeas]]"]
+---
 # Idea: Uso del móvil como objeto bufón
 
 **Origen:** Sesión 02 — improvisación "Profe de clásico y alumno" (bufón de pie vs. bufón de suelo). El móvil apareció orgánicamente en manos de Sandra (reina/autoridad) y Damián (bufón) lo usó para mostrar la desconexión con su hija.

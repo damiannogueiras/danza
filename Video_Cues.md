@@ -1,3 +1,7 @@
+---
+tags: [video, cues, tecnica]
+relacionado: ["[[Estructura_Pieza]]", "[[guion-dinero-i]]"]
+---
 # Video Cues — pieza (Sandra & Damián)
 
 > Documento vivo. El video es un tercer intérprete: contrapunto, memoria, distorsión, testigo (no ilustración).

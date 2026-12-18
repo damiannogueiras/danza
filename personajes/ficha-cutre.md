@@ -1,3 +1,7 @@
+---
+tags: [personaje, cutre, dinero, damian]
+relacionado: ["[[guion-dinero-i]]", "[[personajes/ficha-urana]]", "[[ficha-plantilla]]"]
+---
 # Ficha de personaje — EL CUTRE
 
 > Personaje del cuadro "Dinero" ([guion-dinero-i.md](../ideas/guion-dinero-i.md)). Parte de Damián (Máscara Social + Blindaje, **Manager de apaño con descargas Firefighter de abandono** — reclasificado desde "Firefighter", ver análisis al final). Dolor que protege: desilusión, pérdida de estándar.

@@ -1,3 +1,7 @@
+---
+tags: [sesion, lluvia-ideas]
+relacionado: ["[[ideas]]", "[[Estructura_Pieza]]", "[[ideas/uso-del-movil]]", "[[ideas/sesion-movil-5min]]"]
+---
 # Sesión 04 — Lluvia de ideas
 
 **Fecha:** 2026-11-02

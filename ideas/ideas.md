@@ -1,3 +1,7 @@
+---
+tags: [ideas, indice]
+relacionado: ["[[guion-dinero-i]]", "[[carmen_partes]]", "[[Estructura_Pieza]]"]
+---
 # Ideas
 
 Canal para anotar propuestas y desarrollarlas.
