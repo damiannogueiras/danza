@@ -1,6 +1,6 @@
 # Ficha de personaje — LA URAÑA
 
-> Personaje del cuadro "Dinero" (guion-dinero-i.md). Parte de Sandra (exiliada / Parte Herida: vergüenza, soledad, vulnerabilidad). Vive en la mugre.
+> Personaje del cuadro "Dinero" ([guion-dinero-i.md](../ideas/guion-dinero-i.md)). Parte de Sandra (exiliada / Parte Herida: vergüenza, soledad, vulnerabilidad). Vive en la mugre.
 
 ---
 

@@ -17,6 +17,7 @@ El proyecto se organiza en dos carpetas principales:
 
 - **`sesiones/`** — Registros de cada sesión de ensayo realizada, plantillas base, referencias y material de composición.
 - **`ideas/`** — Ideas, cuadros, guiones y propuestas de material (no necesariamente vinculadas a una sesión concreta).
+- **`personajes/`** — Fichas y plantillas de personajes de la pieza.
 
 ## Agent Principal
 
@@ -39,7 +40,7 @@ O dentro de una sesión: menciona `@director-bufon` o pide "cambia al agent dire
 ### Inicio de sesión de ensayo
 1. Abre opencode en `/root/.kimaki/projects/kimaki/datos/danza`
 2. Activa `director-bufon`
-3. El agent leerá: `sesiones/`, última `Sesion_XX.md`, `AGENTS.md`, carpeta `video_bruto/`
+3. El agent leerá: `sesiones/`, `personajes/`, última `Sesion_XX.md`, `AGENTS.md`, carpeta `video_bruto/`
 4. Te propondrá foco y ajustes para la sesión de hoy
 
 ### Durante el ensayo
@@ -62,6 +63,8 @@ O dentro de una sesión: menciona `@director-bufon` o pide "cambia al agent dire
 | `ideas.md` | `ideas/` | Ideas generales y propuestas | Continuo |
 | `guion-dinero-i.md` | `ideas/` | Guion cuadro "Dinero" | Cuando se desarrolle |
 | `carmen_partes.md` | `ideas/` | Partes cuadro Carmen | Cuando se desarrolle |
+| `ficha-plantilla.md` | `personajes/` | Plantilla para fichas de personaje | Rara vez |
+| `ficha-<nombre>.md` | `personajes/` | Ficha individual de personaje | Continuo |
 | `video_bruto/` | raíz | Grabaciones crudas (Damián graba) | Cada sesión |
 | `video_edit/` | raíz | Ediciones, loops, mapping tests | Fase composición |
 

@@ -31,9 +31,13 @@
 - [[ideas/guion-dinero-i|Guion Dinero I]]
 - [[ideas/carmen_partes|Partes Carmen]]
 - [[ideas/mario_partes|Partes Mario]]
-- [[ideas/ficha-plantilla|Ficha plantilla]]
 - [[ideas/uso-del-movil|Uso del móvil]]
 - [[ideas/sesion-movil-5min|Sesión móvil 5 min]]
+
+## 🎭 Personajes
+- [[personajes/ficha-plantilla|Ficha plantilla]]
+- [[personajes/ficha-cutre|El Cutre]]
+- [[personajes/ficha-urana|La Uraña]]
 
 ## 🛠️ Operativa (opencode)
 - Instrucciones del agente/harness: [[AGENTS]]
@@ -43,5 +47,6 @@
 ## 📁 Convenciones
 - Sesiones: `sesiones/Sesion_NN[_Tema].md`
 - Ideas/cuadros: `ideas/<nombre>.md`
+- Personajes: `personajes/ficha-<nombre>.md`
 - Adjuntos (pdf/img): preferir `adjuntos/` (o junto a la nota si ya está así)
 - Vídeo pesado: `video_bruto/` y `video_edit/` (fuera del índice de Obsidian cuando crezcan)
