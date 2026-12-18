@@ -1,5 +1,6 @@
 ---
 tags: [personaje, urana, dinero, sandra]
+resumen: Ficha de la Uraña: exiliada, vergüenza, soledad, vive en la mugre.
 relacionado: ["[[guion-dinero-i]]", "[[personajes/ficha-cutre]]", "[[ficha-plantilla]]"]
 ---
 # Ficha de personaje — LA URAÑA

@@ -1,5 +1,6 @@
 ---
 tags: [sesion, dinero, partes]
+resumen: Improvisación Dinero: partes y personajes Cutre/Uraña.
 relacionado: ["[[guion-dinero-i]]", "[[personajes/ficha-cutre]]", "[[personajes/ficha-urana]]"]
 ---
 # Sesión 05 — Dinero (improvisación / partes)

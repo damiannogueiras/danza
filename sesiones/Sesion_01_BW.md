@@ -1,5 +1,6 @@
 ---
 tags: [sesion, body-weather, experimentacion]
+resumen: Experimentación inicial: Body Weather, motor del bufón.
 relacionado: ["[[Vocabulario_Bufon]]", "[[Referencias]]"]
 ---
 # Sesión 01 — Experimentación

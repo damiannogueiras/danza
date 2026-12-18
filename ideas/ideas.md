@@ -1,5 +1,6 @@
 ---
 tags: [ideas, indice]
+resumen: Canal de propuestas e ideas generales del proyecto.
 relacionado: ["[[guion-dinero-i]]", "[[carmen_partes]]", "[[Estructura_Pieza]]"]
 ---
 # Ideas

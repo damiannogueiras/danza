@@ -1,5 +1,6 @@
 ---
 tags: [personaje, cutre, dinero, damian]
+resumen: Ficha del Chapuzas (Cutre): ingeniero en paro, apaño, exiliada artista.
 relacionado: ["[[guion-dinero-i]]", "[[personajes/ficha-urana]]", "[[ficha-plantilla]]"]
 ---
 # Ficha de personaje — EL CUTRE

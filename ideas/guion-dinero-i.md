@@ -1,5 +1,6 @@
 ---
 tags: [guion, dinero, partes, cuadro]
+resumen: Guion del cuadro Dinero: 9 partes de Damián y 8 de Sandra, exiliadas y dinámicas.
 relacionado: ["[[ideas]]", "[[personajes/ficha-cutre]]", "[[personajes/ficha-urana]]", "[[carmen_partes]]", "[[Estructura_Pieza]]", "[[Video_Cues]]"]
 ---
 # Guion Dinero I — Trabajo con Partes

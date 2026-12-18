@@ -1,5 +1,6 @@
 ---
 tags: [sesion, lluvia-ideas]
+resumen: Lluvia de ideas y exploración del móvil como objeto bufón.
 relacionado: ["[[ideas]]", "[[Estructura_Pieza]]", "[[ideas/uso-del-movil]]", "[[ideas/sesion-movil-5min]]"]
 ---
 # Sesión 04 — Lluvia de ideas

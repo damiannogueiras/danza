@@ -1,5 +1,6 @@
 ---
 tags: [vocabulario, bufon, lenguaje]
+resumen: Léxico compartido: gestos, objetos, ritmos, imágenes y dinámicas Sandra/Damián.
 relacionado: ["[[Estructura_Pieza]]", "[[sesiones/Sesion_01_BW]]", "[[sesiones/Sesion_02_Bufon]]"]
 ---
 # Vocabulario Bufón — léxico compartido

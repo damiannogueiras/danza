@@ -1,5 +1,6 @@
 ---
 tags: [sesion, dinero, cuerpo, urana, cutre]
+resumen: Dinero: del nombre al cuerpo; Exploration Body Weather.
 relacionado: ["[[guion-dinero-i]]", "[[personajes/ficha-cutre]]", "[[personajes/ficha-urana]]", "[[Referencias]]"]
 ---
 # Sesión 06 — Dinero: del nombre al cuerpo

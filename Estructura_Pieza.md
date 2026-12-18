@@ -1,5 +1,6 @@
 ---
 tags: [pieza, estructura, arco]
+resumen: Arquitectura macro de la pieza: arco, cuadros, transiciones, necesidades técnicas.
 relacionado: ["[[Vocabulario_Bufon]]", "[[Video_Cues]]", "[[guion-dinero-i]]"]
 ---
 # Estructura de la Pieza — arquitectura macro

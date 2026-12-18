@@ -1,5 +1,6 @@
 ---
 tags: [referencias, tecnicas, influencias]
+resumen: Técnicas, influencias y referencias (Body Weather, Corchero, Bassi, etc.).
 relacionado: ["[[Estructura_Pieza]]", "[[Vocabulario_Bufon]]"]
 ---
 # Referencias — Pieza Bufón: Sandra & Damián

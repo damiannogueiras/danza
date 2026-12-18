@@ -1,5 +1,6 @@
 ---
 tags: [referencia, psicologia, partes, carmen-cuenca]
+resumen: Resumen de la entrevista a Carmen Cuenca sobre partes de la personalidad (IFS).
 relacionado: ["[[guion-dinero-i]]", "[[personajes/ficha-cutre]]"]
 ---
 # Estructura Temática: Las partes de la personalidad

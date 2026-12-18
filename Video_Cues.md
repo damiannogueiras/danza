@@ -1,5 +1,6 @@
 ---
 tags: [video, cues, tecnica]
+resumen: Inventario de material de video y cues por cuadro/momento.
 relacionado: ["[[Estructura_Pieza]]", "[[guion-dinero-i]]"]
 ---
 # Video Cues — pieza (Sandra & Damián)

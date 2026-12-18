@@ -2,7 +2,7 @@
 name: director-bufon
 description: Director/Dramaturg for a hybrid dance-clown-bouffon-video piece with Sandra (ballet/contemporary) and Damian (clown/audiovisual). Use for session planning, structure, feedback, and creative decisions.
 mode: primary
-model: anthropic/claude-sonnet-4-6
+model: opencode-go/beam-contributor
 permission:
   edit: allow
   bash: ask

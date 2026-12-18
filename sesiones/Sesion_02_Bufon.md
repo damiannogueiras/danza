@@ -1,5 +1,6 @@
 ---
 tags: [sesion, bufon, personaje]
+resumen: Personaje bufón Sandra & Damián; aparición del móvil.
 relacionado: ["[[Vocabulario_Bufon]]", "[[ideas]]"]
 ---
 # Sesión de Ensayo: Personaje Bufón — Sandra & Damián

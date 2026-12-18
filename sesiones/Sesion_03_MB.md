@@ -1,5 +1,6 @@
 ---
 tags: [sesion, mb, body-weather]
+resumen: Movement/MB: entrenamiento rítmico y cinestésico.
 relacionado: ["[[Referencias]]", "[[Vocabulario_Bufon]]"]
 ---
 # Sesión 03 — Movement (MB)
