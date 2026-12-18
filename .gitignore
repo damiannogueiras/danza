@@ -16,3 +16,13 @@
 .env
 .env.*
 !.env.example
+
+# Vídeo (pesado; decidir si versionar más adelante)
+video_bruto/
+video_edit/
+
+# Opencode (deps locales)
+.opencode/node_modules/
+
+# Artefactos Obsidian
+Sin nombre*/
