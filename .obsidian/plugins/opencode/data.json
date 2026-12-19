@@ -1,0 +1,9 @@
+{
+  "opencodePath": "/opt/homebrew/bin/opencode",
+  "defaultWorkingDirectory": "",
+  "environmentVariables": {},
+  "terminalFontSize": 14,
+  "terminalFontFamily": "monospace",
+  "newSessionArgs": "",
+  "shiftEnterNewline": false
+}
