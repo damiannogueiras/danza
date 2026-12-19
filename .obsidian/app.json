@@ -12,5 +12,6 @@
     "video_bruto/",
     "video_edit/",
     "**/node_modules/"
-  ]
+  ],
+  "promptDelete": false
 }
