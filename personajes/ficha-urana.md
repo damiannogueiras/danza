@@ -35,10 +35,17 @@ relacionado: ["[[guion-dinero-i]]", "[[personajes/ficha-cutre]]", "[[ficha-plant
 - **Sonido social:** solo emite sonido si se dirigen a ella por sorpresa y se siente intimidada: entonces reacciona con un **bufido gutural** y se mueve muy rápido. El bufido es su única frase de bienvenida — no dice "qué quieres", dice "sé que estoy aquí".
 
 ## 5. Familia
-- (Pendiente.)
+- **Origen:** tuvo familia, casa y hogar. No nació en la mugre: **la mugre es un destierro**, no un origen. Ese "antes" existe y ya no se cuenta.
+- **El destierro:** empezaron a etiquetarla de **furiosa y sucia** — y lo hacían cuando hacía ejercer su deseo. No la echaron de golpe: la gente se fue distanciando, hasta que Úrsula no sintió ningún apoyo emocional. Finalmente se fue sola a un mundo social desconocido. El destierro fue gradual y lo ejecutó la indiferencia más que la expulsión: nadie la echó — nadie la sostuvo.
+- **La herida:** se avergüenza **de ella misma**. Su ecuación interna: sus impulsos de acción acaban en castigo. Querer = castigo. Por eso (conecta con "la que se sintió sucia por querer"): el deseo no lo extirpó — aprendió que el deseo la pierde.
+- **Cómo la protege:** se esconde. Vive en una **cueva**. Para que no la vean se cubre con su **manto** cuando está fuera, y también encuentra objetos y lugares tras los que esconderse: un bidón, una valla, el propio chal. El escondite es su sistema de protección completo: la cueva (casa), el manto (ropa), el escondite improvisado (astucia). Todo el vestuario y el objeto son, en el fondo, instrumentos de ocultación.
 
 ## 6. Hobbies y gustos
-- (Pendiente.)
+- **Ocio:** admirar puestas de sol y amaneceres. Escuchar los pájaros. Sentir el mar y el río. Los rayos del sol sobre la piel. Trabajar con sus palos. Su ocio no cuesta dinero: es atención — mirar, escuchar, sentir. La que se comunica con la naturaleza no la usa solo para rastrear: también la disfruta.
+- **Comida:** bayas, fruta, raíces y plantas. Comedora de hallazgo. El festín sería algo dulce — **un trozo de chocolate**. El dulce es lo que un destierro no produce: solo el mundo de la gente lo tira.
+- **Ropa:** (véase vestuario — trozos encontrados; el chal-camuflaje.)
+- **Música / lectura:** los pájaros como banda sonora; el agua como música.
+- **Placeres secretos:** **asearse.** Le da vergüenza que se sepa: se siente hermosa. Se mira en el reflejo y encuentra belleza. La etiqueta era "sucia" — y la parte que esconde, el exilio dentro del exilio, es la que se quiere limpia y se admira. Nadie puede verla asearse: si alguien la viera, vería lo que no le permitieron ser.
 
 ## 7. Relación con el dinero
 - (Pendiente.)
