@@ -90,6 +90,12 @@ Las relaciones del Chapuzas son con la uraña, el indeciso y el impulsivo.
 ## 11. Notas de ensayo / hallazgos
 - (Espacio para anotar descubrimientos en sesión.)
 
+- **Encuentro con la uraña (propuesta pendiente de probar):** habitan por separado (él hurga su montón, ella rastrea a ras de suelo) hasta que los dos encuentran el mismo objeto a la vez. Duelo de manos: "esto lo puedo arreglar yo" contra la transformación silenciosa de ella.
+- **Momento espejo:** al lanzarse los dos a la misma pieza, sus cuerpos se copian — él cree verse a sí mismo (espejismo) y mientras se mira, la mano lenta de la uraña cierra sobre la pieza. La ráfaga la pierde; el cierre lento la gana.
+- **La sorpresa:** el Cutre la descubre siendo lo que la etiqueta niega (aseándose, dando dinero a otro mendigo). Se ve a sí mismo reflejado en alguien que no se disculpa. Repetir el encuentro con las cuatro salidas del susto de ella (inmovilización, chal, palo, huida).
+- **Régimen verbal:** él habla en plano; ella solo suena (bufido, "¡Atrás!").
+- **Final posible:** él abandona un cacharro a medias; la mano de ella lo recoge y lo transforma. El montón del Cutre es el supermercado de la uraña.
+
 ---
 *Ficha viva. Actualizar tras cada ensayo.*
 

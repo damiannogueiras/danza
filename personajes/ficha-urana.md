@@ -87,7 +87,13 @@ relacionado: ["[[guion-dinero-i]]", "[[personajes/ficha-cutre]]", "[[ficha-plant
 - **Ante la amabilidad:** no contesta. Dirige una mirada suave y amorosa. Le encantaría hablar, pero **se da cuenta de que las palabras no llegan a la garganta.** El agradecimiento existe; el idioma, no.
 
 ## 11. Notas de ensayo / hallazgos
-- (Pendiente.)
+- **Encuentro con el Cutre (propuesta pendiente de probar):**
+  - Habitan por separado primero: mismo espacio, dos zonas. Él hurga en su montón (rápido, inquieto); ella rastrea a ras de suelo (lenta, olfateando). El público ve que buscan lo mismo; ellos no se ven.
+  - **Conflicto:** los dos encuentran el mismo objeto tirado a la vez. Duelo de manos, no de palabras: "esto lo puedo arreglar yo" (él) contra la transformación silenciosa (ella). Arreglar vs. alquimia.
+  - **Momento espejo (Sandra):** cuando los dos se lanzan a la misma pieza, los dos hacen lo mismo — se miran y el cuerpo del otro confirma su estrategia. Imitación como táctica de recolectores: si el otro lo hace, algo habrá visto. En espejo exacto, el Cutre cree verse a sí mismo — y mientras él está ocupado en su propio espejismo, **la mano lenta de Úrsula cierra sobre la pieza**. El espejo no es simetría neutra: es una estafa de tiempo. La ráfaga la pierde; el cierre lento la gana.
+  - **La sorpresa:** él la ve (a la uraña, no a la etiqueta): se descuida ella aseándose o dando dinero a otro mendigo. Él se ve reflejado en alguien que no se disculpa. Ella: inmovilización o bufido — repetir el encuentro con las cuatro salidas del susto.
+  - **Régimen verbal:** él habla en plano ("es lo que hay"); ella solo suena (bufido, "¡Atrás!"). Su plano contra su animalidad.
+  - **Final posible:** él se rinde con un cacharro a medias, lo suelta — la mano de ella lo recoge desde el suelo y lo transforma. **El montón del Cutre es el supermercado de Úrsula.** La caída del uno es el hallazgo de la otra.
 
 ---
 *Ficha viva. Actualizar tras cada ensayo.*
