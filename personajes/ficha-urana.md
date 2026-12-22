@@ -48,10 +48,27 @@ relacionado: ["[[guion-dinero-i]]", "[[personajes/ficha-cutre]]", "[[ficha-plant
 - **Placeres secretos:** **asearse.** Le da vergüenza que se sepa: se siente hermosa. Se mira en el reflejo y encuentra belleza. La etiqueta era "sucia" — y la parte que esconde, el exilio dentro del exilio, es la que se quiere limpia y se admira. Nadie puede verla asearse: si alguien la viera, vería lo que no le permitieron ser.
 
 ## 7. Relación con el dinero
-- (Pendiente.)
+- **Visión:** es un bien que cree que no puede atesorar. Lo desea — admira el brillo de una moneda, la mira como mira sus palos: torcida, labrada por el paso de manos. El dinero no es para gastar (no compra: el mundo de la compra la echó) ni para transformar (ya está labrado): es un objeto de deseo puro, inútil y brillante. Cuando tiene o encuentra dinero, lo guarda muy escondido.
+- **Gesto con el dinero:** dos destinos, según el encuentro. **Si encuentra a alguien mendigando, se lo da** — la que no pide le da a quien pide: la única transferencia social que admite, compasión de desterrada a desterrado. Si no, se lo lleva a la cueva y lo esconde. El gesto de guardarlo: escondido, no guardado — el dinero comparte el destino de la belleza: también hay que ocultarlo para no ser castigada por tenerlo.
+- **Dolor que protege:** el dinero es **lo que la gente tiene y utiliza para hacer daño.** No lo teme por escasez: le teme por lo que le costó — la gente con dinero la etiquetó de furiosa y sucia. El brillo de la moneda es la cara bonita de lo mismo que la desterró. De ahí su doblez: desea el brillo y lo entierra.
 
 ## 8. Vocabulario físico (para ensayo)
-- (Pendiente.)
+- **Gestos raíz** (encender el estado con estos):
+  1. **Rastreo:** a ras de suelo, encorvada/acuclillada, olisqueando, mirada al plano medio — el suelo y la oportunidad en la misma capa.
+  2. **La ráfaga del hallazgo:** mira fija al objeto de deseo, mano rápida, estallido corto, vuelta a la lentitud.
+  3. **El cierre lento:** recogen rápido, cierran lento — dedos con urgencia, puño con dificultad (artritis). El deseo va más rápido que el cuerpo.
+- **Amenaza — cuatro salidas del mismo susto:** inmovilización / camuflarse con el chal / ataque con el palo / huida.
+- **El bufido:** gutural + movimiento muy rápido. Solo ante amenaza. Su única frase de bienvenida.
+- **El aseo secreto:** el cuerpo por fin se abre un poco; gestos de cuidado, mirarse en el reflejo, la única expresión de contento; se corta de golpe si sospecha presencia.
+- **El palo:** bastón / arma / joya; labrar, pulir la madera.
+- **Ceder hacia el suelo:** el peso tiende abajo; de rodillas; la vertical como lugar prohibido (o reservado).
+- **Gestos faciales:**
+  - **Cara de rastreo:** la cara no expresa, capta. Cejas a media altura, nariz activa, labios entreabiertos por la respiración del olfato. Una cara dirigida al mundo.
+  - **La mirada fija del deseo:** al hallar un objeto, todo el rostro se quieta menos los ojos: clavados en él. El deseo no se cree con derecho a mostrarse en la cara.
+  - **Cara escondida:** baja, cubierta por chal y mechones; nunca la cara completa a la vista. Cuando la miran, gira o baja un poco más. Ojos de costado, oblicuo.
+  - **El dolor de cuello:** pequeña mueca lateral al forzar la mirada arriba — dolor crónico incorporado a la cara.
+  - **El susto:** ojos muy abiertos, parpadeo corto, sin gesto de llamada — no busca ayuda, no hay a quién.
+  - **La belleza prohibida:** durante el aseo la cara se suaviza, la boca casi sonríe, se mira al reflejo con contento. Se corta de golpe si sospecha presencia.
 
 ## 9. Relación con otras partes
 - (Pendiente.)
