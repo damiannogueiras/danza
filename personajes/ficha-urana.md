@@ -71,10 +71,20 @@ relacionado: ["[[guion-dinero-i]]", "[[personajes/ficha-cutre]]", "[[ficha-plant
   - **La belleza prohibida:** durante el aseo la cara se suaviza, la boca casi sonríe, se mira al reflejo con contento. Se corta de golpe si sospecha presencia.
 
 ## 9. Relación con otras partes
-- (Pendiente.)
+- **La punky:** la respeta. Libertaria — y eso le gusta. Le asusta que la punky llame su atención en sociedad (Úrsula no quiere ser observada), pero en general se llevan muy bien. Son las dos del eje "rechazo y vergüenza": la punky ataca hacia fuera, la uraña se esconde hacia dentro.
+- **La reina altruista:** la ve de lejos. No se relacionan. Pero admira su cara relajada y aparentemente feliz. La reina es la que la compensa (según el guion: la reina regala lo que Úrsula esconde) — y ni la conozca.
+- **En general:** Úrsula las ve a todas como **partes más poderosas**. Cree que no pertenecen al mismo estrato, así que no se relaciona. Se coloca sola en el fondo de la pirámide — aunque las otras partes son ella.
+- **El avaro:** le da susto. Lo juzga un hombre duro y le asusta. (Dos heridas de escasez frente a frente: el avaro endurece, la uraña se esconde.)
+- **El impulsivo:** la divierte. Sus movimientos erráticos le hacen gracia. Es lo más parecido a un espectáculo que se permite mirar.
+- **El neutro:** si el neutro la encuentra escondida, se quedaría **admirándolo como si en su cueva por fin entrase la luz**. Se dejaría permear por su presencia. Es el único encuentro que no activa el susto: la sanación posible del cuadro — que el observador llegue hasta el fondo de la pirámide y sea bien recibido.
 
 ## 10. Frases posibles (diálogo mínimo)
-- (Pendiente.)
+- *"Me dedico a sobrevivir, sin más, hasta que un día no amanezca."* (cuando le preguntan a qué se dedica)
+- **Bufido gutural** (cuando la sorprenden y se siente intimidada) — no es frase: es su bienvenida.
+- **"¡Atrás!"** — la frase que sale antes del ataque, cuando el bufido no basta.
+- **Habla sola con los animales** y **canta a los palos** con sus sonidos guturales en tono suave: su única conversación cotidiana.
+- Todos los días se dice **"Buenos días, Úrsula"** mentalmente. Es el único nombre que la pronuncia — el ritual mínimo de existencia: si nadie me nombra, me nombro yo.
+- **Ante la amabilidad:** no contesta. Dirige una mirada suave y amorosa. Le encantaría hablar, pero **se da cuenta de que las palabras no llegan a la garganta.** El agradecimiento existe; el idioma, no.
 
 ## 11. Notas de ensayo / hallazgos
 - (Pendiente.)
