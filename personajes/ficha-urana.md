@@ -30,7 +30,9 @@ relacionado: ["[[guion-dinero-i]]", "[[personajes/ficha-cutre]]", "[[ficha-plant
 - **Ante la amenaza**, todas las respuestas son posibles: **inmovilizarse, camuflarse (el chal), atacar (el palo), huir.** No hay una defensa predeterminada — decide (o decide el cuerpo) según el instante. Para escena: cuatro salidas de un mismo susto, todas verdaderas; el estado se puede variar repitiendo la misma amenaza con distinta salida.
 
 ## 4. Vida social
-- (Pendiente.)
+- **¿Tiene amigos?** No tiene a nadie. Su comunidad no es humana: se comunica con la naturaleza — animales, piedras, palos. El palo no es solo herramienta: es interlocutor. (La bruja desterrada no está sola del todo: está sola entre personas.)
+- **¿Cómo se relaciona?** Observa sin ser vista. Ronda. Y si confía, se acerca con **curiosidad ingenua** — el gesto que rompe la pauta: del rastreo desconfiado a la aproximación curiosa, casi de criatura. La confianza existe, pero es infantil, sin cálculo social: es la confianza de quien nunca tuvo con quién practicarla.
+- **Sonido social:** solo emite sonido si se dirigen a ella por sorpresa y se siente intimidada: entonces reacciona con un **bufido gutural** y se mueve muy rápido. El bufido es su única frase de bienvenida — no dice "qué quieres", dice "sé que estoy aquí".
 
 ## 5. Familia
 - (Pendiente.)
